@@ -7,6 +7,10 @@
     "sourceTemplate": "Template 1",
     "sourceVersion": "1.2.0"
   },
+  "legal": {
+    "companyName": "Moura Sociedade Individual de Advocacia",
+    "cnpj": "34.659.829/0001-12"
+  },
   "professional": {
     "name": "Dr. Lucas Felipe do Nascimento Moura",
     "officeName": "Nascimento Moura Advogados Associados",
@@ -178,10 +182,8 @@
   "pending": [
     "Confirmar sufixo da OAB: 22.107 ou 22.107/O.",
     "Validar o título de especialista em Direito Bancário.",
-    "Confirmar o número oficial do WhatsApp.",
     "Definir a headline final: dor, curiosidade ou teste das duas versões.",
     "Enviar foto profissional do Dr. Lucas e/ou da equipe.",
-    "Enviar a Política de Sigilo e Proteção de Dados para inclusão no site.",
     "Confirmar domínio oficial, CEP e dados para indexação.",
     "Realizar revisão jurídica final do conteúdo antes da publicação."
   ]

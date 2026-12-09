@@ -3,6 +3,8 @@ import logo from "../../assets/nascimento-moura-logo-optimized.png";
 import { templateConfig as site } from "../../config/template.config";
 
 export function Footer() {
+  const whatsappHref = "https://wa.me/" + site.contact.phone;
+
   return (
     <footer>
       <div className="container footer-grid">
@@ -24,6 +26,13 @@ export function Footer() {
           <a href={site.contact.instagram} target="_blank" rel="noreferrer"><Instagram aria-hidden="true" />{site.contact.instagramLabel}</a>
           <span><MapPin aria-hidden="true" />{site.location.address}</span>
         </address>
+      </div>
+      <div className="container footer-identity" aria-label="Identificação e contato">
+        <div><b>RAZÃO SOCIAL</b><span>{site.legal.companyName}</span></div>
+        <div><b>CNPJ</b><span>{site.legal.cnpj}</span></div>
+        <a href={"mailto:" + site.contact.email}><b>E-MAIL</b><span>{site.contact.email}</span></a>
+        <a href={whatsappHref} target="_blank" rel="noreferrer"><b>WHATSAPP</b><span>{site.phoneLabel}</span></a>
+        <a href="/privacidade.html"><b>PRIVACIDADE</b><span>Política de Privacidade</span></a>
       </div>
       <div className="container footer-bottom">
         <span>© {new Date().getFullYear()} {site.displayName}.</span>

@@ -444,6 +444,10 @@ footer { padding-top: 78px; background: var(--navy-deep); color: var(--ivory); }
 .footer-nav a, .footer-contact a, .footer-contact span { color: rgba(251, 246, 235, .72); font-size: .68rem; line-height: 1.55; }
 .footer-contact a, .footer-contact span { display: flex; align-items: flex-start; gap: 10px; }
 .footer-contact svg { flex: 0 0 auto; width: 15px; height: 15px; }
+.footer-identity { display: grid; grid-template-columns: 1.25fr .8fr 1.3fr 1fr .9fr; gap: 24px; padding: 25px 0 28px; border-top: 1px solid rgba(251, 246, 235, .15); }
+.footer-identity > div, .footer-identity > a { display: flex; min-width: 0; flex-direction: column; gap: 7px; color: rgba(251, 246, 235, .72); font-size: .65rem; line-height: 1.6; overflow-wrap: anywhere; }
+.footer-identity b { color: rgba(251, 246, 235, .42); font-size: .56rem; letter-spacing: .13em; }
+.footer-identity a:hover { color: var(--white); }
 .footer-bottom { display: grid; grid-template-columns: .42fr 1.58fr; gap: 50px; padding: 25px 0; border-top: 1px solid rgba(251, 246, 235, .15); color: rgba(251, 246, 235, .43); font-size: .57rem; line-height: 1.65; }
 .developed-by { display: block; width: max-content; margin: 18px auto 0; padding: 0 0 25px; color: rgba(251, 246, 235, .5); font-size: .58rem; font-weight: 500; }
 .developed-by:hover { color: var(--white); }
@@ -529,6 +533,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
   .contact-details { border-top: 1px solid rgba(251, 246, 235, .2); border-left: 0; }
   .footer-grid { grid-template-columns: 1fr 1fr; }
   .footer-brand { grid-column: 1 / -1; }
+  .footer-identity { grid-template-columns: 1fr 1fr; }
   .footer-bottom { grid-template-columns: 1fr; gap: 14px; }
 }
 
@@ -587,6 +592,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
   .floating-whatsapp span { display: none; }
   .footer-grid { grid-template-columns: 1fr; gap: 42px; }
   .footer-brand { grid-column: auto; }
+  .footer-identity { grid-template-columns: 1fr; gap: 18px; }
 }
 
 @media (max-width: 420px) {
