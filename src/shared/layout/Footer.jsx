@@ -36,7 +36,7 @@ export function Footer() {
       </div>
       <div className="container footer-bottom">
         <span>© {new Date().getFullYear()} {site.displayName}.</span>
-        <span>Este material tem caráter meramente informativo e não constitui publicidade profissional nos termos do Provimento nº 205/2021 do CFOAB. As informações aqui veiculadas não garantem resultados específicos.</span>
+        <span>Conteúdo de caráter meramente informativo, em conformidade com o Provimento nº 205/2021 do CFOAB. As informações não garantem resultados específicos.</span>
       </div>
       <a className="developed-by" href="https://somos4juris.com.br/" target="_blank" rel="noopener noreferrer">Desenvolvido por 4Juris</a>
     </footer>
